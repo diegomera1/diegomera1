@@ -1,38 +1,36 @@
 # Diego Mera
 
-**Software developer · AI integrations · Full-stack applications**
+**Software engineer · Full-stack development, DevOps and applied AI**  
+Ecuador · Open to international remote roles · Spanish and English (B2)
 
-I build practical software, connect systems through APIs, and explore how AI agents can work reliably with real application data. Based in Ecuador, open to remote software engineering opportunities.
+I build web applications and connect systems through APIs. As a technical lead, I designed a platform that connected an ERP and payroll system to plant equipment. My work has included a React PWA, API integrations and remote ERP access through Cloudflare.
 
-## Featured project
+## [EventProof MCP](https://github.com/diegomera1/eventproof-mcp) · Public project
 
-### [EventProof MCP](https://github.com/diegomera1/eventproof-mcp)
-A Python regression harness for camera-event assistants using the Model Context Protocol (MCP). It runs deterministic synthetic fixtures against actual JSON-RPC responses, checks evidence citations, and catches incorrect counts or unsupported answers.
+Could a camera assistant count one person twice and still quote a valid clip? EventProof checks time windows, distinct tracks and citations against synthetic events. It also tests whether the assistant acknowledges missing evidence.
 
-- Python 3.10+, standard library only
-- MCP over stdio, structured evaluation and regression tests
-- Synthetic, reproducible data; no API keys or customer footage required
+The Python demo starts an MCP server over stdio, sends JSON-RPC requests and compares a correct answer set with a deliberately flawed one. It runs locally with the standard library and synthetic data.
 
-```bash
-python3 eventproof.py demo
-python3 -m unittest discover -s tests -v
-```
+[13 regression tests](https://github.com/diegomera1/eventproof-mcp/blob/0ab03019f33960aa3bf15897af3652d276defebc/tests/test_eventproof.py) · [Passing CI run](https://github.com/diegomera1/eventproof-mcp/actions/runs/49182599577) · [Run the demo](https://github.com/diegomera1/eventproof-mcp#quick-start)
 
-## Technical focus
+## Portfolio · In development
 
-| Area | Tools and approaches |
+| Project | What the local tests check |
 | --- | --- |
-| Web development | TypeScript, JavaScript, React, responsive interfaces |
-| Backend & integrations | Python, REST APIs, MCP, SQL, data workflows |
-| Cloud & deployment | Cloudflare Workers, Pages, D1 and R2 |
-| Engineering practice | Git, automated tests, documentation, security-aware design |
+| **StayPilot** · Rails, PostgreSQL, React | Two simultaneous requests for one room produce one reservation and one conflict. |
+| **EdgeDesk** · TypeScript, Workers, D1, R2 | A user from one organization cannot read, modify or download another organization’s tickets and attachments. |
+| **AtlasAI** · Python, retrieval, MCP | A citation can quote the right document and still give the wrong measurement. The evaluator checks both the evidence and the answer. |
+| **FieldOps** · SwiftUI, Workers | An offline inspection survives a restart. A retry after a lost response records the change only once. |
 
-## Portfolio in progress
+These projects use synthetic data. Codex assisted with implementation, tests and documentation. The repositories remain private during review.
 
-I am preparing independently reproducible projects focused on serverless full-stack applications, data pipelines, and AI-assisted workflows. Each published project will include source code, setup instructions, tests and an explanation of the architecture. Private and client-specific code stays private.
+<details>
+<summary><strong>En español</strong></summary>
 
-## En español
+Soy ingeniero de software en Ecuador y estoy disponible para trabajo remoto internacional. He trabajado en desarrollo web, DevOps y liderazgo técnico. Diseñé una plataforma que integró el ERP y la nómina con equipos de planta. Participé en el desarrollo de una PWA en React y habilité el acceso remoto al ERP con Cloudflare.
 
-Soy desarrollador de software en Ecuador. Me interesa construir aplicaciones útiles, integrar inteligencia artificial y automatizar procesos con sistemas que se puedan probar y mantener. Estoy organizando este perfil como portafolio profesional; los próximos proyectos se incorporarán cuando estén documentados y verificados.
+**[EventProof MCP](https://github.com/diegomera1/eventproof-mcp)** comprueba si un asistente cita el clip correcto, evita contar dos veces la misma trayectoria y reconoce cuándo faltan datos. La demo de Python usa eventos sintéticos. Puedes [ejecutarla localmente](https://github.com/diegomera1/eventproof-mcp#quick-start) y revisar [las pruebas](https://github.com/diegomera1/eventproof-mcp/blob/0ab03019f33960aa3bf15897af3652d276defebc/tests/test_eventproof.py).
 
-[Explore my repositories](https://github.com/diegomera1?tab=repositories)
+**Portafolio en desarrollo.** Las pruebas locales cubren reservas simultáneas en StayPilot, aislamiento entre empresas en EdgeDesk, citas y unidades de medida en AtlasAI y sincronización sin conexión en FieldOps. Uso datos sintéticos y asistencia de Codex para programar, documentar y probar estos proyectos. Los repositorios se mantienen privados durante la revisión.
+
+</details>
