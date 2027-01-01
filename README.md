@@ -4,7 +4,7 @@
 
 Full-stack development, DevOps and applied AI · Spanish and English (B2)
 
-[Portfolio](https://diegomera1.github.io/portfolio-web/) · [Review guide](https://diegomera1.github.io/portfolio-web/review/) · [Portafolio en español](https://diegomera1.github.io/portfolio-web/es/) · [En español](#en-español)
+[Interactive portfolio](https://diegomera.pages.dev/) · [Experience](https://diegomera.pages.dev/#experience) · [Review guide](https://diegomera.pages.dev/review/) · [Portafolio en español](https://diegomera.pages.dev/es/) · [Trayectoria](https://diegomera.pages.dev/es/#experience) · [En español](#en-español)
 
 ![Original illustration of an Andean volcano, a river and connected ridgelines](assets/andes.webp)
 
@@ -14,9 +14,9 @@ I build web applications and connect systems through APIs. My work includes tech
 
 | Project | Engineering question | Local evidence |
 | --- | --- | --- |
-| [**StayPilot**](https://github.com/diegomera1/staypilot) · Rails, PostgreSQL, React | What happens when two operators reserve the same room? | [Watch the demo](https://diegomera1.github.io/portfolio-web/projects/staypilot/#demo) · [32 tests](https://github.com/diegomera1/staypilot/blob/main/docs/evidence.md). One hold wins and the other request returns 409. Payments are simulated. |
-| [**EdgeDesk**](https://github.com/diegomera1/edgedesk) · TypeScript, Workers, D1, R2 | Can one company open another company’s ticket if both use number 1048? | [Watch the demo](https://diegomera1.github.io/portfolio-web/projects/edgedesk/#demo) · [16 tests](https://github.com/diegomera1/edgedesk/blob/main/docs/evidence.md). The API checks membership for reads, edits and downloads. |
-| [**AtlasAI**](https://github.com/diegomera1/atlasai) · Python, FastAPI, RAG, MCP | Can a genuine quote support the wrong answer? | [Watch the demo](https://diegomera1.github.io/portfolio-web/projects/atlasai/#demo) · [69 tests](https://github.com/diegomera1/atlasai/blob/main/docs/evidence.md). A separate evaluation preserves early failures and 146 fixed regression cases. |
+| [**StayPilot**](https://github.com/diegomera1/staypilot) · Rails, PostgreSQL, React | What happens when two operators reserve the same room? | [Watch the demo](https://diegomera.pages.dev/projects/staypilot/#demo) · [32 tests](https://github.com/diegomera1/staypilot/blob/main/docs/evidence.md). One hold wins and the other request returns 409. Payments are simulated. |
+| [**EdgeDesk**](https://github.com/diegomera1/edgedesk) · TypeScript, Workers, D1, R2 | Can one company open another company’s ticket if both use number 1048? | [Watch the demo](https://diegomera.pages.dev/projects/edgedesk/#demo) · [16 tests](https://github.com/diegomera1/edgedesk/blob/main/docs/evidence.md). The API checks membership for reads, edits and downloads. |
+| [**AtlasAI**](https://github.com/diegomera1/atlasai) · Python, FastAPI, RAG, MCP | Can a genuine quote support the wrong answer? | [Watch the demo](https://diegomera.pages.dev/projects/atlasai/#demo) · [69 tests](https://github.com/diegomera1/atlasai/blob/main/docs/evidence.md). A separate evaluation preserves early failures and 146 fixed regression cases. |
 
 ## More engineering work
 
@@ -26,7 +26,7 @@ I build web applications and connect systems through APIs. My work includes tech
 - [**TraceEdge**](https://github.com/diegomera1/traceedge) · Comparing TypeScript and Rust/WASM under the same HTTP workload. The median and p95 tell different stories.
 - [**FieldOps Mobile**](https://github.com/diegomera1/fieldops-mobile) · SwiftUI and SQLite for offline inspections, retries and conflict resolution in an iOS simulator.
 
-**Integration labs** · [EdgeDesk SLA](https://github.com/diegomera1/edgedesk-sla) calculates support deadlines across time zones with Java and Spring Boot. [StayPilot Reconcile](https://github.com/diegomera1/staypilot-reconcile) compares payment references and amounts with C# and ASP.NET Core. [See both walkthroughs](https://diegomera1.github.io/portfolio-web/review/#labs-title).
+**Integration labs** · [EdgeDesk SLA](https://github.com/diegomera1/edgedesk-sla) calculates support deadlines across time zones with Java and Spring Boot. [StayPilot Reconcile](https://github.com/diegomera1/staypilot-reconcile) compares payment references and amounts with C# and ASP.NET Core. [See both walkthroughs](https://diegomera.pages.dev/review/#labs-title).
 
 The eight applications and two labs are **in development**. They use synthetic data. I defined the use cases and acceptance criteria. Codex assisted with implementation, tests and documentation. The [portfolio source](https://github.com/diegomera1/portfolio-web) includes both languages, diagrams, transcripts and verification reports.
 
@@ -45,13 +45,13 @@ python3 -m unittest discover -s tests -v
 
 ## En español
 
-Trabajo en desarrollo de software, DevOps e integración de sistemas. Vivo en Ecuador y estoy disponible para trabajo remoto internacional. En la [guía de revisión](https://diegomera1.github.io/portfolio-web/es/revision/) puedes seguir tres decisiones técnicas y contrastarlas con grabaciones, código y pruebas.
+Trabajo en desarrollo de software, DevOps e integración de sistemas. Vivo en Ecuador y estoy disponible para trabajo remoto internacional. En la [guía de revisión](https://diegomera.pages.dev/es/revision/) puedes seguir tres decisiones técnicas y contrastarlas con grabaciones, código y pruebas.
 
 - [**StayPilot**](https://github.com/diegomera1/staypilot/blob/main/README.es.md) protege la ocupación de una habitación mediante una restricción en PostgreSQL.
 - [**EdgeDesk**](https://github.com/diegomera1/edgedesk/blob/main/README.es.md) comprueba que una empresa no pueda abrir o modificar los tickets y adjuntos de otra.
 - [**AtlasAI**](https://github.com/diegomera1/atlasai/blob/main/README.es.md) distingue una cita textual de una respuesta respaldada por evidencia y registra las abstenciones.
 
-El [catálogo en español](https://diegomera1.github.io/portfolio-web/es/proyectos/) incluye también colaboración en tiempo real, automatización, visión, rendimiento y una aplicación móvil. Los [laboratorios de Java y .NET](https://diegomera1.github.io/portfolio-web/es/revision/#labs-title) tienen sus propios resultados. Las demostraciones usan datos sintéticos. Los proyectos siguen en desarrollo y se prepararon con asistencia de IA.
+El [catálogo en español](https://diegomera.pages.dev/es/proyectos/) incluye también colaboración en tiempo real, automatización, visión, rendimiento y una aplicación móvil. Los [laboratorios de Java y .NET](https://diegomera.pages.dev/es/revision/#labs-title) tienen sus propios resultados. Las demostraciones usan datos sintéticos. Los proyectos siguen en desarrollo y se prepararon con asistencia de IA.
 
 ## Study archive · Prácticas
 
