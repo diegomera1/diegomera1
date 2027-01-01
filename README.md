@@ -1,21 +1,59 @@
 # Diego Mera
 
-**Software engineer · Full-stack development, DevOps and applied AI**  
-Ecuador · Open to international remote roles · Spanish and English (B2)
+**Software engineer · Ecuador · Open to international remote roles**
 
-I build web applications and connect systems through APIs. As a technical lead, I designed a platform that connected an ERP and payroll system to plant equipment. My work has included a React PWA, API integrations and remote ERP access through Cloudflare.
+Full-stack development, DevOps and applied AI · Spanish and English (B2)
 
-## [EventProof MCP](https://github.com/diegomera1/eventproof-mcp) · Public project
+[Portfolio](https://diegomera1.github.io/portfolio-web/) · [Review guide](https://diegomera1.github.io/portfolio-web/review/) · [Portafolio en español](https://diegomera1.github.io/portfolio-web/es/) · [En español](#en-español)
 
-Could a camera assistant count one person twice and still quote a valid clip? EventProof checks time windows, distinct tracks and citations against synthetic events. It also tests whether the assistant acknowledges missing evidence.
+![Original illustration of an Andean volcano, a river and connected ridgelines](assets/andes.webp)
 
-The Python demo starts an MCP server over stdio, sends JSON-RPC requests and compares a correct answer set with a deliberately flawed one. It runs locally with the standard library and synthetic data.
+I build web applications and connect systems through APIs. My work includes technical leadership, software for industrial operations and remote access to an ERP through Cloudflare. In my portfolio, I start with a failure that another engineer can reproduce.
 
-[13 regression tests](https://github.com/diegomera1/eventproof-mcp/blob/0ab03019f33960aa3bf15897af3652d276defebc/tests/test_eventproof.py) · [Passing CI run](https://github.com/diegomera1/eventproof-mcp/actions/runs/49182599577) · [Run the demo](https://github.com/diegomera1/eventproof-mcp#quick-start)
+## Three projects to start with
 
-## Public exercises · Reviewed branches
+| Project | Engineering question | Local evidence |
+| --- | --- | --- |
+| [**StayPilot**](https://github.com/diegomera1/staypilot) · Rails, PostgreSQL, React | What happens when two operators reserve the same room? | [Watch the demo](https://diegomera1.github.io/portfolio-web/projects/staypilot/#demo) · [32 tests](https://github.com/diegomera1/staypilot/blob/main/docs/evidence.md). One hold wins and the other request returns 409. Payments are simulated. |
+| [**EdgeDesk**](https://github.com/diegomera1/edgedesk) · TypeScript, Workers, D1, R2 | Can one company open another company’s ticket if both use number 1048? | [Watch the demo](https://diegomera1.github.io/portfolio-web/projects/edgedesk/#demo) · [16 tests](https://github.com/diegomera1/edgedesk/blob/main/docs/evidence.md). The API checks membership for reads, edits and downloads. |
+| [**AtlasAI**](https://github.com/diegomera1/atlasai) · Python, FastAPI, RAG, MCP | Can a genuine quote support the wrong answer? | [Watch the demo](https://diegomera1.github.io/portfolio-web/projects/atlasai/#demo) · [69 tests](https://github.com/diegomera1/atlasai/blob/main/docs/evidence.md). A separate evaluation preserves early failures and 146 fixed regression cases. |
 
-[Keyboard-accessible interface](https://github.com/diegomera1/PracticaInterfaces/tree/review/accessible-web) · [C# stacks and queues](https://github.com/diegomera1/EstructuraDeDatos/tree/review/dotnet-10) · [Python classification notebooks](https://github.com/diegomera1/ActivitysIA/tree/review/reproducible-notebooks)
+## More engineering work
+
+- [**PulseBoard**](https://github.com/diegomera1/pulseboard) · Reconnecting a collaborative board without duplicating writes. Svelte, Durable Objects and WebSockets.
+- [**FlowForge**](https://github.com/diegomera1/flowforge) · Signed webhooks, retries and approval before sensitive operations. Hono, Queues and Workflows.
+- [**VisionLedger**](https://github.com/diegomera1/visionledger) · OpenCV, FFmpeg and time-based evidence. Two missed crossings are documented in the held-back synthetic videos.
+- [**TraceEdge**](https://github.com/diegomera1/traceedge) · Comparing TypeScript and Rust/WASM under the same HTTP workload. The median and p95 tell different stories.
+- [**FieldOps Mobile**](https://github.com/diegomera1/fieldops-mobile) · SwiftUI and SQLite for offline inspections, retries and conflict resolution in an iOS simulator.
+
+**Integration labs** · [EdgeDesk SLA](https://github.com/diegomera1/edgedesk-sla) calculates support deadlines across time zones with Java and Spring Boot. [StayPilot Reconcile](https://github.com/diegomera1/staypilot-reconcile) compares payment references and amounts with C# and ASP.NET Core. [See both walkthroughs](https://diegomera1.github.io/portfolio-web/review/#labs-title).
+
+The eight applications and two labs are **in development**. They use synthetic data. I defined the use cases and acceptance criteria. Codex assisted with implementation, tests and documentation. The [portfolio source](https://github.com/diegomera1/portfolio-web) includes both languages, diagrams, transcripts and verification reports.
+
+## A small example you can run
+
+[**EventProof MCP**](https://github.com/diegomera1/eventproof-mcp) checks five synthetic camera-event queries. Two detections with the same track ID count once. Missing labels require an explicit statement of uncertainty. The example runs locally using Python 3.10 or newer and the standard library.
+
+```sh
+git clone https://github.com/diegomera1/eventproof-mcp.git
+cd eventproof-mcp
+python3 eventproof.py demo
+python3 -m unittest discover -s tests -v
+```
+
+[13 regression tests](https://github.com/diegomera1/eventproof-mcp/blob/0ab03019f33960aa3bf15897af3652d276defebc/tests/test_eventproof.py) · [CI result](https://github.com/diegomera1/eventproof-mcp/actions/runs/49182599577)
+
+## En español
+
+Trabajo en desarrollo de software, DevOps e integración de sistemas. Vivo en Ecuador y estoy disponible para trabajo remoto internacional. En la [guía de revisión](https://diegomera1.github.io/portfolio-web/es/revision/) puedes seguir tres decisiones técnicas y contrastarlas con grabaciones, código y pruebas.
+
+- [**StayPilot**](https://github.com/diegomera1/staypilot/blob/main/README.es.md) protege la ocupación de una habitación mediante una restricción en PostgreSQL.
+- [**EdgeDesk**](https://github.com/diegomera1/edgedesk/blob/main/README.es.md) comprueba que una empresa no pueda abrir o modificar los tickets y adjuntos de otra.
+- [**AtlasAI**](https://github.com/diegomera1/atlasai/blob/main/README.es.md) distingue una cita textual de una respuesta respaldada por evidencia y registra las abstenciones.
+
+El [catálogo en español](https://diegomera1.github.io/portfolio-web/es/proyectos/) incluye también colaboración en tiempo real, automatización, visión, rendimiento y una aplicación móvil. Los [laboratorios de Java y .NET](https://diegomera1.github.io/portfolio-web/es/revision/#labs-title) tienen sus propios resultados. Las demostraciones usan datos sintéticos. Los proyectos siguen en desarrollo y se prepararon con asistencia de IA.
+
+## Study archive · Prácticas
 
 <details>
 <summary>All 14 academic revisions · Las 14 prácticas revisadas</summary>
@@ -33,26 +71,6 @@ La rama principal conserva la entrega original de cada ejercicio. Cada enlace ab
 
 </details>
 
-## Portfolio · In development
+---
 
-| Project | What the local tests check |
-| --- | --- |
-| **StayPilot** · Rails, PostgreSQL, React | Two simultaneous requests for one room produce one reservation and one conflict. |
-| **EdgeDesk** · TypeScript, Workers, D1, R2 | A user from one organization cannot read, modify or download another organization’s tickets and attachments. |
-| **AtlasAI** · Python, retrieval, MCP | Subject and measurement checks raised the same bilingual handbook test from 29 to 32 correct results in 32 synthetic cases. |
-| **FieldOps** · SwiftUI, Workers | An offline inspection survives a restart. A retry after a lost response records the change only once. |
-
-These projects use synthetic data. Codex assisted with implementation, tests and documentation. The repositories remain private during review.
-
-<details>
-<summary><strong>En español</strong></summary>
-
-Soy ingeniero de software en Ecuador y estoy disponible para trabajo remoto internacional. He trabajado en desarrollo web, DevOps y liderazgo técnico. Diseñé una plataforma que integró el ERP y la nómina con equipos de planta. Participé en el desarrollo de una PWA en React y habilité el acceso remoto al ERP con Cloudflare.
-
-**[EventProof MCP](https://github.com/diegomera1/eventproof-mcp)** comprueba si un asistente cita el clip correcto, evita contar dos veces la misma trayectoria y reconoce cuándo faltan datos. La demo de Python usa eventos sintéticos. Puedes [ejecutarla localmente](https://github.com/diegomera1/eventproof-mcp#quick-start) y revisar [las pruebas](https://github.com/diegomera1/eventproof-mcp/blob/0ab03019f33960aa3bf15897af3652d276defebc/tests/test_eventproof.py).
-
-**Prácticas abiertas.** Puedes probar la [interfaz de ejercicios](https://github.com/diegomera1/PracticaInterfaces/tree/review/accessible-web) o consultar [los cuadernos de clasificación](https://github.com/diegomera1/ActividadesIA/tree/review/reproducible-notebooks). Las catorce revisiones están enlazadas más arriba.
-
-**Portafolio en desarrollo.** Las pruebas locales cubren reservas simultáneas en StayPilot, aislamiento entre empresas en EdgeDesk, citas y unidades de medida en AtlasAI y sincronización sin conexión en FieldOps. Uso datos sintéticos y asistencia de Codex para programar, documentar y probar estos proyectos. Los repositorios se mantienen privados durante la revisión.
-
-</details>
+<sub>The Andean cover was generated for this profile with OpenAI’s image tool. Application screenshots and recordings come from local runs.</sub>
